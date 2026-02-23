@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arab Countries Explorer</title>
+<link rel="stylesheet" href="Arab Countries.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1 class="title">Arab Countries Explorer</h1>
+
+    <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Type Egypt, Saudi Arabia, Morocco..."
+    >
+
+    <div id="countryCard" class="card hidden">
+        <h2 id="countryName"></h2>
+        <img id="flag">
+        <p><strong>Capital:</strong> <span id="capital"></span></p>
+        <p><strong>Population:</strong> <span id="population"></span></p>
+        <p><strong>Currency:</strong> <span id="currency"></span></p>
+        <p><strong>Exchange Rate (1 USD =):</strong> <span id="exchange"></span></p>
+    </div>
+
+    <div class="charts hidden" id="chartsSection">
+        <canvas id="populationChart"></canvas>
+        <canvas id="currencyChart"></canvas>
+    </div>
+
+</div>
+
+<script src="Arab Countries.js"></script>
+</body>
+</html>
